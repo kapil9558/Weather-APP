@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Temperature</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <section id="home" class="hero-video">
+       <video class="video-container" autoplay loop muted playsinline id="bgvideo">
+            <source src="weather (2).mp4" type="video/mp4">
+        </video>
+
+        <div class="text-container" style="z-index: 1;">
+                <div class="search-container">
+                    <input type="text" class="search-box" id="cityInput" placeholder="Enter city name (e.g. Ambaojai)">
+                    <button class="search-btn" onclick="getWeather()">Search</button>
+                </div>
+
+                <div class="weather-container" id="weatherContainer">
+                    <div class="loading">Enter a city to see weather</div>
+                </div>
+            </div>
+        
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>
